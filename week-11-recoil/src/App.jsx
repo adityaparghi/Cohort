@@ -1,6 +1,6 @@
 import { RecoilRoot, useRecoilValue, useSetRecoilState } from 'recoil'
 import { counterAtom } from './store/count';
-
+//wrap the function inside the memo then it will only re-render when props changes 
 
 function App() {
 
@@ -29,7 +29,7 @@ function CounterComponent(){
   </div>
 }
 
-function Increase(){
+function Increase(){s
   const setCount = useSetRecoilState(counterAtom);
   return <button onClick={() => setCount(c=>c+1)}>
     Increase
