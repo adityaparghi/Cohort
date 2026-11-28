@@ -1,9 +1,9 @@
-// function greetName(firstname : string){
-//     return "hello " + firstname + ` hii ${firstname}`;
-// }
+function greetName(firstname : string){
+    return "hello " + firstname + ` hii ${firstname}`;
+}
 
-// let fname  = greetName("god");
-// console.log(fname);
+let fname  = greetName("god");
+console.log(fname);
 
 function executer(anotherFunction:(count : number) => void ){
     let count = 0;
@@ -19,10 +19,10 @@ function anotherFunction(count: number){
 
 executer(anotherFunction);
 
-// function delayedCall(fn: () => void){
-//     setTimeout(fn, 5000);
-// }
+function delayedCall(fn: () => void){
+    setTimeout(fn, 5000);
+}
 
-// delayedCall(function(){
-//     console.log("hi there");
-// })
+delayedCall(function(){
+    console.log("hi there");
+})
