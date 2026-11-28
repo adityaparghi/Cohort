@@ -5,4 +5,11 @@ function greetName(firstname) {
 }
 let fname = greetName("god");
 console.log(fname);
+function executer(anotherFunction) {
+    setInterval(() => anotherFunction(), 1000);
+}
+function anotherFunction() {
+    console.log("another function executed after 1 second");
+}
+executer(anotherFunction);
 //# sourceMappingURL=index.js.map

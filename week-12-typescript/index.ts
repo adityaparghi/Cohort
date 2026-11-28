@@ -4,3 +4,13 @@ function greetName(firstname : string){
 
 let fname  = greetName("god");
 console.log(fname);
+
+function executer(anotherFunction : Function){
+    setInterval(() => anotherFunction(), 1000)
+}
+
+function anotherFunction(){
+    console.log("another function executed after 1 second");
+}
+
+executer(anotherFunction);
